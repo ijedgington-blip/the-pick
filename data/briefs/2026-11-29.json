@@ -15,9 +15,9 @@
       "kelly_fraction": 0.033,
       "reasoning": "Fifth-placed Bournemouth arrive on a remarkable 10-match winning streak across all competitions under Marco Rose, with Evanilson scoring in six consecutive Premier League games and key starters rested during their midweek Europa League win over Celta Vigo. The Cherries have also won the last three head-to-head meetings against Fulham, including 1-0 at Craven Cottage in May. Fifteenth-placed Fulham have scored just once in each of their last seven matches and are without Emile Smith Rowe, making 2.50 standout value.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 25,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.041,
       "reasoning": "Tottenham have surged into the top half under Roberto De Zerbi by winning four of their last five Premier League matches, arrive fully rested with no midweek fixture, and welcome Sandro Tonali back from illness. Eighteenth-placed Sunderland (9 pts, -9 GD) face a quick turnaround after Thursday's European trip against Jagiellonia Białystok, with defenders Omar Alderete and Dayann Methalie both illness doubts. Ladbrokes' 1.95 overweights last season's Stadium of Light H2H.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 19.5,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.015,
       "reasoning": "Crystal Palace sit bottom of the Premier League on 7 points (-15 GD), having lost five consecutive domestic games without keeping a clean sheet, and now face a short turnaround after Thursday's taxing Europa League clash with Real Sociedad. Eleventh-placed Hull City hold double Palace's points tally (14 pts, +2 GD) and travel fresh off a 2-0 clean-sheet win over second-placed Brighton led by an in-form Oli McBurnie. Pricing the Tigers at 3.50 severely underestimates the current league gulf.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 35,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 17.06,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "win",
+  "acca_return": 170.6
 }
