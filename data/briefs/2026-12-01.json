@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Coventry City vs Ipswich Town",
+      "league": "Premier League",
+      "kickoff": "2026-12-01T20:00:00Z",
+      "pick": "Away",
+      "pick_label": "Ipswich Town to win",
+      "odds": 2.8,
+      "implied_prob": 35.7,
+      "our_prob": 42.5,
+      "edge": 6.8,
+      "kelly_fraction": 0.019,
+      "reasoning": "Both sides sit level on 12 points in a tight Premier League six-pointer, but Coventry are hit by a severe injury crisis that rules out both primary strikers (Taiwo Awoniyi and Haji Wright) along with Josh Eccles, Aurèle Amenda, and Luke Woolfenden. Ipswich arrive with a nearly full-strength squad, buoyed by fighting back from 2-0 down to draw 2-2 with Aston Villa, and boast a stronger goalscoring record (17 GF vs Coventry's 13). While Ipswich are winless in six, they have won the last five competitive meetings against Coventry, making Ladbrokes' 2.80 away price generous value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": false,
+  "acca_odds": null,
+  "acca_result": null,
+  "acca_return": null
+}

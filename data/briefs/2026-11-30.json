@@ -15,9 +15,9 @@
       "kelly_fraction": 0.034,
       "reasoning": "Eleventh-placed Espanyol (15 pts) have tightened up impressively under new manager Eder Sarabia, entering unbeaten in three league matches with three consecutive clean sheets and Roberto Fernández in sharp scoring form. Eighteenth-placed Getafe (12 pts) have lost four straight across all competitions, failed to keep a clean sheet in 11 games, and conceded first in 11 consecutive away matches. With Getafe also hit by Clemens Riedel's suspension, injuries to Kike García and Álex Calatrava, and red cards in back-to-back games, Ladbrokes' 2.05 underprices the home side due to their slow early-season home start.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": false,

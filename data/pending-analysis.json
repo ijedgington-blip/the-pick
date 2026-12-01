@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "fixtures": [
     {
-      "match": "Espanyol vs Getafe",
-      "league": "La Liga - Spain",
-      "kickoff": "2026-11-30T20:00:00Z",
-      "homeTeam": "Espanyol",
-      "awayTeam": "Getafe",
-      "homeOdds": 2.05,
-      "drawOdds": 3.1,
-      "awayOdds": 4,
-      "homeImplied": 48.8,
-      "drawImplied": 32.3,
-      "awayImplied": 25,
+      "match": "Coventry City vs Ipswich Town",
+      "league": "EPL",
+      "kickoff": "2026-12-01T20:00:00Z",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Ipswich Town",
+      "homeOdds": 2.4,
+      "drawOdds": 3.4,
+      "awayOdds": 2.8,
+      "homeImplied": 41.7,
+      "drawImplied": 29.4,
+      "awayImplied": 35.7,
       "redditContext": []
     }
   ]
