@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Bournemouth vs Brighton and Hove Albion",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "pick": "Home",
+      "pick_label": "Bournemouth to win",
+      "odds": 2.1,
+      "implied_prob": 47.6,
+      "our_prob": 58.0,
+      "edge": 10.4,
+      "kelly_fraction": 0.047,
+      "reasoning": "Bournemouth enter in sensational form under Marco Rose, riding a club-record 11-match winning streak across all competitions and six consecutive clean sheets at the Vitality Stadium. Brighton have lost back-to-back 1-0 league games to Hull and Newcastle without scoring and arrive with a severe defensive and attacking injury crisis—missing captain Lewis Dunk, Kaoru Mitoma, Evan Ferguson, Matt O'Riley, and suspended centre-back Olivier Boscagli, with Luka Vuskovic and Mats Wieffer also doubtful. Ladbrokes' 2.10 home price underestimates Bournemouth's momentum and Brighton's depleted backline.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Newcastle United vs Manchester United",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "pick": "Home",
+      "pick_label": "Newcastle United to win",
+      "odds": 2.37,
+      "implied_prob": 42.2,
+      "our_prob": 52.0,
+      "edge": 9.8,
+      "kelly_fraction": 0.036,
+      "reasoning": "Manchester United are in deep crisis near the relegation zone under Mauricio Pochettino, coming off consecutive 4-0 thrashings (most recently at home to Brentford) with four defeats and one draw in their last five. To make matters worse, Harry Maguire is suspended, Noussair Mazraoui is doubtful through illness, and Luke Shaw, Manuel Ugarte, Marcus Rashford, and Benjamin Šeško remain unavailable. Newcastle just beat Brighton 1-0 away and have won the last four league meetings against Man United at St James' Park, making 2.37 strong home value.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Hull City vs Nottingham Forest",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "pick": "Home",
+      "pick_label": "Hull City to win",
+      "odds": 3.7,
+      "implied_prob": 27.0,
+      "our_prob": 35.0,
+      "edge": 8.0,
+      "kelly_fraction": 0.015,
+      "reasoning": "Hull City sit 9th on 17 points, remain unbeaten at the MKM Stadium all season, and arrive with back-to-back wins over Brighton (2-0) and Crystal Palace (3-2). Nottingham Forest sit five points behind in 14th and are winless in four away matches (D1, L3), yet Ladbrokes price Forest as even-money (2.00) favourites on the road following their home win over a slumping Chelsea. Despite Hull carrying several midfield/squad injuries, 3.70 for an unbeaten home side against a poor travelling Forest team offers clear value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 18.41,
+  "acca_result": null,
+  "acca_return": null
+}
