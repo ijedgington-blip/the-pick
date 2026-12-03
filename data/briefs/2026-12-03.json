@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Tottenham Hotspur vs Fulham",
+      "league": "Premier League",
+      "kickoff": "2026-12-03T20:00:00Z",
+      "pick": "Home",
+      "pick_label": "Tottenham Hotspur to win",
+      "odds": 1.75,
+      "implied_prob": 57.1,
+      "our_prob": 63.0,
+      "edge": 5.9,
+      "kelly_fraction": 0.039,
+      "reasoning": "Tottenham Hotspur arrive in strong Premier League form under Roberto De Zerbi, having won five of their last six league games—including a 2-0 away win at Sunderland—and are chasing a fourth consecutive home victory. Fulham sit 17th on 11 points, winless in five across all competitions after losing 2-1 at home to Bournemouth, and travel with key absences: Oscar Bobb is out for the year, Benjamin Lecomte is sidelined, and Joachim Andersen and Emile Smith Rowe are expected to miss out. While Fulham have won the last three head-to-head meetings and Spurs carry several attacking injuries, Ladbrokes' 1.75 home price undervalues Tottenham's current momentum and home strength.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": false,
+  "acca_odds": null,
+  "acca_result": null,
+  "acca_return": null
+}
