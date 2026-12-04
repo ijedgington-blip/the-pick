@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Sheffield United vs West Ham United",
+      "league": "Championship",
+      "kickoff": "2026-12-04T20:00:00Z",
+      "pick": "Home",
+      "pick_label": "Sheffield United to win",
+      "odds": 2.9,
+      "implied_prob": 34.5,
+      "our_prob": 40.0,
+      "edge": 5.5,
+      "kelly_fraction": 0.014,
+      "reasoning": "Both sides sit level on 27 points (7W-6D-5L), yet Ladbrokes price Sheffield United as clear home underdogs at 2.90. Chris Wilder's side have lost just once in their last eight league games and are unbeaten in five at Bramall Lane. West Ham only just snapped a six-game winless run under new boss Scott Parker with a narrow 1-0 home win over Stoke and remain winless in their last three away trips, making the Blades strong value at home.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Alavés vs Espanyol",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-04T20:00:00Z",
+      "pick": "Away",
+      "pick_label": "Espanyol to win",
+      "odds": 4.0,
+      "implied_prob": 25.0,
+      "our_prob": 29.0,
+      "edge": 4.0,
+      "kelly_fraction": 0.007,
+      "reasoning": "Alavés's 1.91 home price appears inflated by last weekend's shock 2-1 win at Real Madrid, and they have not strung together three straight league victories since 2023/24. Espanyol are unbeaten in four under new manager Eder Sarabia (2W-2D) with tightened defensive structure, chasing a third consecutive away win with Roberto Fernández (7 league goals) in strong form. With 14 of the last 15 meetings decided by a single goal or ending level, 4.00 undervalues an organised visiting side.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Bayern Munich vs SC Paderborn",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 9.5,
+      "implied_prob": 10.5,
+      "our_prob": 13.5,
+      "edge": 3.0,
+      "kelly_fraction": 0.002,
+      "reasoning": "Bayern's 1.18 home price is ineligible under the 1.50 floor, and Ladbrokes' 9.50 on the draw (10.5% implied) overlooks Bayern's recent league stalemates and injury crisis. Vincent Kompany's side have drawn three of their last four Bundesliga matches and are missing up to nine senior players, including suspended Joshua Kimmich and injured Harry Kane, Serge Gnabry, and Alphonso Davies. Paderborn arrive with high confidence after demolishing Schalke 8-1 and are healthy enough to make this a tighter contest than the market expects, though this remains a speculative longshot.",
+      "confidence": "low",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 110.2,
+  "acca_result": null,
+  "acca_return": null
+}

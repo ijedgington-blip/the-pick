@@ -1,18 +1,46 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "fixtures": [
     {
-      "match": "Tottenham Hotspur vs Fulham",
-      "league": "EPL",
-      "kickoff": "2026-12-03T20:00:00Z",
-      "homeTeam": "Tottenham Hotspur",
-      "awayTeam": "Fulham",
-      "homeOdds": 1.75,
-      "drawOdds": 3.7,
-      "awayOdds": 4.5,
-      "homeImplied": 57.1,
-      "drawImplied": 27,
-      "awayImplied": 22.2,
+      "match": "Sheffield United vs West Ham United",
+      "league": "Championship",
+      "kickoff": "2026-12-04T20:00:00Z",
+      "homeTeam": "Sheffield United",
+      "awayTeam": "West Ham United",
+      "homeOdds": 2.9,
+      "drawOdds": 3.3,
+      "awayOdds": 2.37,
+      "homeImplied": 34.5,
+      "drawImplied": 30.3,
+      "awayImplied": 42.2,
+      "redditContext": []
+    },
+    {
+      "match": "Bayern Munich vs SC Paderborn",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "homeTeam": "Bayern Munich",
+      "awayTeam": "SC Paderborn",
+      "homeOdds": 1.18,
+      "drawOdds": 9.5,
+      "awayOdds": 10,
+      "homeImplied": 84.7,
+      "drawImplied": 10.5,
+      "awayImplied": 10,
+      "redditContext": []
+    },
+    {
+      "match": "Alavés vs Espanyol",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-04T20:00:00Z",
+      "homeTeam": "Alavés",
+      "awayTeam": "Espanyol",
+      "homeOdds": 1.91,
+      "drawOdds": 3.4,
+      "awayOdds": 4,
+      "homeImplied": 52.4,
+      "drawImplied": 29.4,
+      "awayImplied": 25,
       "redditContext": []
     }
   ]
