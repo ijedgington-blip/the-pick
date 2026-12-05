@@ -15,9 +15,9 @@
       "kelly_fraction": 0.014,
       "reasoning": "Both sides sit level on 27 points (7W-6D-5L), yet Ladbrokes price Sheffield United as clear home underdogs at 2.90. Chris Wilder's side have lost just once in their last eight league games and are unbeaten in five at Bramall Lane. West Ham only just snapped a six-game winless run under new boss Scott Parker with a narrow 1-0 home win over Stoke and remain winless in their last three away trips, making the Blades strong value at home.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.007,
       "reasoning": "Alavés's 1.91 home price appears inflated by last weekend's shock 2-1 win at Real Madrid, and they have not strung together three straight league victories since 2023/24. Espanyol are unbeaten in four under new manager Eder Sarabia (2W-2D) with tightened defensive structure, chasing a third consecutive away win with Roberto Fernández (7 league goals) in strong form. With 14 of the last 15 meetings decided by a single goal or ending level, 4.00 undervalues an organised visiting side.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.002,
       "reasoning": "Bayern's 1.18 home price is ineligible under the 1.50 floor, and Ladbrokes' 9.50 on the draw (10.5% implied) overlooks Bayern's recent league stalemates and injury crisis. Vincent Kompany's side have drawn three of their last four Bundesliga matches and are missing up to nine senior players, including suspended Joshua Kimmich and injured Harry Kane, Serge Gnabry, and Alphonso Davies. Paderborn arrive with high confidence after demolishing Schalke 8-1 and are healthy enough to make this a tighter contest than the market expects, though this remains a speculative longshot.",
       "confidence": "low",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 110.2,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "loss",
+  "acca_return": 0
 }

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-05",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Real Racing Club de Santander vs Deportivo La Coruña",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-05T13:00:00Z",
+      "pick": "Home",
+      "pick_label": "Real Racing Club de Santander to win",
+      "odds": 2.25,
+      "implied_prob": 44.4,
+      "our_prob": 52.0,
+      "edge": 7.6,
+      "kelly_fraction": 0.03,
+      "reasoning": "Racing Santander sit 7th on 20 points—their best La Liga start since 2007/08—and enter on a three-match league winning streak. Deportivo are 13th with just one victory in their last ten league outings (4D-5L), a single away win all season, and arrive bruised from a 5-1 defeat to Barcelona. With Racing also winning the last five head-to-head meetings, Ladbrokes' 2.25 price appears overly influenced by their midweek Copa del Rey rotation exit.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "SC Freiburg vs TSG Hoffenheim",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-05T14:30:00Z",
+      "pick": "Home",
+      "pick_label": "SC Freiburg to win",
+      "odds": 1.8,
+      "implied_prob": 55.6,
+      "our_prob": 62.5,
+      "edge": 6.9,
+      "kelly_fraction": 0.043,
+      "reasoning": "Freiburg sit 3rd in the Bundesliga with 23 points (7W-2D-2L, +11 GD), riding an eight-match unbeaten run across all competitions and formidable home form at the Europa-Park Stadion. Hoffenheim are 15th on 12 points, winless in four away games, and come off a 4-0 home thrashing by Augsburg. At 1.80, Ladbrokes underprice the gap in current form and quality between the two sides.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Villarreal vs Real Sociedad",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-05T17:30:00Z",
+      "pick": "Home",
+      "pick_label": "Villarreal to win",
+      "odds": 1.95,
+      "implied_prob": 51.3,
+      "our_prob": 57.0,
+      "edge": 5.7,
+      "kelly_fraction": 0.03,
+      "reasoning": "Villarreal have turned a corner with three consecutive wins across all competitions and swept this fixture last season (3-1 at home, 3-2 away), while Real Sociedad have not won at Estadio de la Cerámica since December 2023. Sociedad arrive on a four-match losing streak across all competitions, leaking nine goals in their last three outings including a 4-0 midweek defeat to Real Madrid, making Villarreal solid value at 1.95.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 7.9,
+  "acca_result": null,
+  "acca_return": null
+}
