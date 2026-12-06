@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Getafe vs Valencia",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-06T17:30:00Z",
+      "pick": "Away",
+      "pick_label": "Valencia to win",
+      "odds": 2.9,
+      "implied_prob": 34.5,
+      "our_prob": 42.0,
+      "edge": 7.5,
+      "kelly_fraction": 0.02,
+      "reasoning": "Valencia have won four consecutive away matches across all competitions without conceding a single goal and have won each of their last three meetings against Getafe, including a 1-0 victory at the Coliseum. Getafe sit in the relegation zone on a grim run (L-D-L-L-L) that includes a humiliating midweek Copa del Rey defeat to fourth-tier Real Ávila and a prolonged scoring drought, making Ladbrokes' 2.90 price on the visitors clear value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "FC Schalke 04 vs Borussia Dortmund",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-06T14:30:00Z",
+      "pick": "Away",
+      "pick_label": "Borussia Dortmund to win",
+      "odds": 1.67,
+      "implied_prob": 59.9,
+      "our_prob": 67.0,
+      "edge": 7.1,
+      "kelly_fraction": 0.053,
+      "reasoning": "Schalke enter the Revierderby in deep crisis: winless in eight Bundesliga matches (3D-5L), still searching for their first home league win of the season, and reeling from an 8-1 hammering by Paderborn. Dortmund are unbeaten away in the league (3W-2D), have seven wins from 11 Bundesliga games, and are unbeaten in six straight derbies (4W-2D, 14-2 aggregate in the last five), making 1.67 generous despite BVB's midweek cup exit.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Burnley vs Preston North End",
+      "league": "Championship",
+      "kickoff": "2026-12-06T12:00:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 3.9,
+      "implied_prob": 25.6,
+      "our_prob": 31.0,
+      "edge": 5.4,
+      "kelly_fraction": 0.009,
+      "reasoning": "Ladbrokes heavily overprice 22nd-placed Burnley at 1.75 despite the Clarets having zero home league wins all season and missing five key players (Broja, Beyer, Mejbri, Barnes, Satpaev). Preston arrive on a four-match unbeaten Championship run (2W-2D) and have kept three consecutive clean sheets against Burnley—including two goalless league draws last season—making the draw at 3.90 strong value in a tight relegation derby.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 18.89,
+  "acca_result": null,
+  "acca_return": null
+}
