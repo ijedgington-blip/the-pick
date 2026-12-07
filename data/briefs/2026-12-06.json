@@ -15,9 +15,9 @@
       "kelly_fraction": 0.02,
       "reasoning": "Valencia have won four consecutive away matches across all competitions without conceding a single goal and have won each of their last three meetings against Getafe, including a 1-0 victory at the Coliseum. Getafe sit in the relegation zone on a grim run (L-D-L-L-L) that includes a humiliating midweek Copa del Rey defeat to fourth-tier Real Ávila and a prolonged scoring drought, making Ladbrokes' 2.90 price on the visitors clear value.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 29,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.053,
       "reasoning": "Schalke enter the Revierderby in deep crisis: winless in eight Bundesliga matches (3D-5L), still searching for their first home league win of the season, and reeling from an 8-1 hammering by Paderborn. Dortmund are unbeaten away in the league (3W-2D), have seven wins from 11 Bundesliga games, and are unbeaten in six straight derbies (4W-2D, 14-2 aggregate in the last five), making 1.67 generous despite BVB's midweek cup exit.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 16.7,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.009,
       "reasoning": "Ladbrokes heavily overprice 22nd-placed Burnley at 1.75 despite the Clarets having zero home league wins all season and missing five key players (Broja, Beyer, Mejbri, Barnes, Satpaev). Preston arrive on a four-match unbeaten Championship run (2W-2D) and have kept three consecutive clean sheets against Burnley—including two goalless league draws last season—making the draw at 3.90 strong value in a tight relegation derby.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 39,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 18.89,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "win",
+  "acca_return": 188.9
 }
