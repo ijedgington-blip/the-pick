@@ -15,9 +15,9 @@
       "kelly_fraction": 0.005,
       "reasoning": "Only one Ladbrokes fixture is on today's slate, and Sevilla's 1.44 home price falls below our 1.50 minimum odds threshold—leaving the draw at 4.60 as the sole modest value angle. Despite sitting 5th, Sevilla have won just three of seven home league matches (3W-2D-2L), drew their last two at the Sánchez Pizjuán, and carry a flat 0 goal difference (22 GF, 22 GA) with José Ángel Carmona and Marcao sidelined. Bottom-placed Málaga remain winless (0W-5D-9L) but have drawn over a third of their league games (5 of 14, including 2 of 6 away) and showed attacking bite in a 4-3 thriller against Athletic Club, giving the Andalusian derby draw a slight edge at 4.60.",
       "confidence": "low",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": false,

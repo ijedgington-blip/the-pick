@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "AEK Athens vs Galatasaray",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "pick": "Away",
+      "pick_label": "Galatasaray to win",
+      "odds": 2.62,
+      "implied_prob": 38.2,
+      "our_prob": 50.0,
+      "edge": 11.8,
+      "kelly_fraction": 0.036,
+      "reasoning": "Ladbrokes price Galatasaray as slight outsiders at 2.62 despite Okan Buruk's side arriving on a 10-match unbeaten run across all competitions (five straight wins) and three consecutive Champions League clean-sheet victories over Lille, Stuttgart, and Aston Villa. AEK Athens sit 31st in the league phase after four straight European defeats (5 GF, 12 GA) and are without suspended winger Abubakari Koita, while Galatasaray have won six of their last seven meetings against Greek opposition—making 38.2% implied probability clear value.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "AS Roma vs Sporting Lisbon",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "pick": "Away",
+      "pick_label": "Sporting Lisbon to win",
+      "odds": 5.25,
+      "implied_prob": 19.0,
+      "our_prob": 27.0,
+      "edge": 8.0,
+      "kelly_fraction": 0.009,
+      "reasoning": "Ladbrokes heavily overprice 25th-placed Roma at 1.50 despite Gian Piero Gasperini's side managing just one win in five Champions League games, dropping a competition-high 10 points from winning positions, and missing Wesley, Lorenzo Pellegrini, and Devyne Rensch after suffering their first Serie A defeat at Bologna. Ninth-placed Sporting CP (10 points) have won both Champions League away fixtures without conceding (at Lens and Shakhtar) and boast six-goal striker Luis Suárez in peak form, leaving 5.25 (19.0% implied) overly generous even accounting for their poor historical record in Italy.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "West Bromwich Albion vs Cardiff City",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "pick": "Home",
+      "pick_label": "West Bromwich Albion to win",
+      "odds": 1.61,
+      "implied_prob": 62.1,
+      "our_prob": 70.0,
+      "edge": 7.9,
+      "kelly_fraction": 0.065,
+      "reasoning": "Second-placed West Bromwich Albion (38 points, +13 GD) are riding a 10-match unbeaten Championship run, scoring 11 goals while conceding just three across their last five league games, and are unbeaten in their last eight meetings with Cardiff. Eighteenth-placed Cardiff City possess the division's worst defence (38 goals conceded in 19 matches) and have lost four of their last five away fixtures, making 1.61 on the Baggies at The Hawthorns strong value.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 22.15,
+  "acca_result": null,
+  "acca_return": null
+}
