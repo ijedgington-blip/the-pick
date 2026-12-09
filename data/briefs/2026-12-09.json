@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Lincoln City vs Stoke City",
+      "league": "Championship",
+      "kickoff": "2026-12-09T19:45:00Z",
+      "pick": "Away",
+      "pick_label": "Stoke City to win",
+      "odds": 2.3,
+      "implied_prob": 43.5,
+      "our_prob": 56.0,
+      "edge": 12.5,
+      "kelly_fraction": 0.048,
+      "reasoning": "Ladbrokes price automatic promotion contenders Stoke City at 2.30 despite Mark Robins' side sitting near the summit on 38 points and winning six of their last seven Championship matches (most recently beating QPR 1-0). Relegation-threatened Lincoln City sit 21st on 16 points, are winless in seven league outings, and have forward Mikkel Ladefoged doubtful with a hamstring issue, making 43.5% implied probability clear value on the visitors.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Borussia Dortmund vs Inter Milan",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "pick": "Home",
+      "pick_label": "Borussia Dortmund to win",
+      "odds": 2.7,
+      "implied_prob": 37.0,
+      "our_prob": 47.0,
+      "edge": 10.0,
+      "kelly_fraction": 0.029,
+      "reasoning": "Ladbrokes make Inter Milan favourites despite Borussia Dortmund sitting ahead of them in the Champions League table (10 points vs 9) and boasting a formidable Signal Iduna Park record of seven wins in their last nine competitive home games, fresh off a 1-0 Revierderby victory over Schalke. Inter travel heavily depleted in defence without Alessandro Bastoni and Carlos Augusto (with Yann Bisseck also doubtful) after conceding four goals in back-to-back Serie A away draws, making 2.70 on Dortmund at home strong value.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "RC Lens vs Bodø/Glimt",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "pick": "Away",
+      "pick_label": "Bodø/Glimt to win",
+      "odds": 2.62,
+      "implied_prob": 38.2,
+      "our_prob": 47.0,
+      "edge": 8.8,
+      "kelly_fraction": 0.027,
+      "reasoning": "RC Lens sit 34th in the Champions League table with just three points and a joint-worst 19 goals conceded in five matches (including a 9-1 thrashing by Como), enter off a 1-0 domestic defeat to Le Havre, and are decimated by injuries to Odsonne Édouard, Maik Nawrocki, Abdallah Sima, and Ruben Aguilar with Samson Baidoo also doubtful. Bodø/Glimt hold seven points inside the playoff places and arrive in sharp form after beating LASK 1-0 in Europe and Aalesund 4-1 domestically, making 2.62 (38.2% implied) generous on the Norwegian champions.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 16.27,
+  "acca_result": null,
+  "acca_return": null
+}
