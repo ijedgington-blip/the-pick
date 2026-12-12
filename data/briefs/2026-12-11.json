@@ -15,9 +15,9 @@
       "kelly_fraction": 0.046,
       "reasoning": "Ladbrokes price Hamburger SV at 2.25 despite HSV sitting 11th on 16 points, arriving off a 2-1 away win at Union Berlin, and taking three wins and a draw from their last four home Bundesliga games at the Volksparkstadion. FC Schalke 04 sit 16th in deep crisis—winless in 10 straight matches across all competitions with just six league goals scored all season and an 8-1 thrashing at Paderborn in late November—and HSV are unbeaten in their last seven meetings with Schalke (4W, 3D), making 44.4% implied probability clear value even with home injury absences.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.049,
       "reasoning": "Fifth-placed Sevilla (25 points) travel unbeaten in five La Liga matches (W-D-W-D-W) with an explosive attack that recently put six past Málaga and four past Real Sociedad away from home. Elche CF sit 19th on 11 points after losing four of their last five league games, conceding a porous 26 goals in 15 outings, and exiting the Copa del Rey 4-3 to Cartagena, making 1.85 (54.1% implied) strong value on the visitors.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.019,
       "reasoning": "Ladbrokes make Wrexham slight away favourites despite Bolton sitting just two points behind them in the Championship (27 vs 29) and arriving on a three-match league winning streak—scoring nine goals across victories over Birmingham, Blackburn, and Swansea—with midfielder Josh Sheehan returning from suspension. Wrexham have drawn eight of their 20 league games and won only seven overall, so getting 2.75 (36.4% implied) on an in-form Bolton side at the Toughsheet Community Stadium offers solid value.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 27.5,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 11.45,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "loss",
+  "acca_return": 0
 }
