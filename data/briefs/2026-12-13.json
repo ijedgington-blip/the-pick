@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-13",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "TSG Hoffenheim vs Bayern Munich",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-13T16:30:00Z",
+      "pick": "Away",
+      "pick_label": "Bayern Munich to win",
+      "odds": 1.95,
+      "implied_prob": 51.3,
+      "our_prob": 63.0,
+      "edge": 11.7,
+      "kelly_fraction": 0.062,
+      "reasoning": "Bayern Munich remain unbeaten in the Bundesliga (7W, 5D, 0L, +21 GD) and carry a 32-match unbeaten league away streak into Sinsheim, having won the last four Bundesliga meetings against Hoffenheim by an aggregate of 18 goals scored (most recently 5-1). Hoffenheim sit 15th (13 points, 23 goals conceded, D-L-L-W-L in their last five) and are missing Bernardo and Nathan De Cat, making Ladbrokes' 1.95 (51.3% implied)—an overreaction to Bayern's midweek Champions League slip—standout value.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Deportivo La Coruña vs Athletic Bilbao",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-13T15:15:00Z",
+      "pick": "Away",
+      "pick_label": "Athletic Bilbao to win",
+      "odds": 2.15,
+      "implied_prob": 46.5,
+      "our_prob": 55.5,
+      "edge": 9.0,
+      "kelly_fraction": 0.039,
+      "reasoning": "Athletic Bilbao (6th, 23 points, +9 GD) travel to Galicia unbeaten in their recent away league trips and full of momentum after hammering Rayo Vallecano 5-0, with Nico Williams, Iñaki Williams, Oihan Sancet, and Álex Berenguer all available. Deportivo (12th, 18 points) have won just one of their last five home league games and are still searching for their first home clean sheet of the campaign, making 2.15 (46.5% implied) clear value on the visitors.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "FSV Mainz 05 vs SC Freiburg",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-13T14:30:00Z",
+      "pick": "Away",
+      "pick_label": "SC Freiburg to win",
+      "odds": 2.75,
+      "implied_prob": 36.4,
+      "our_prob": 45.0,
+      "edge": 8.6,
+      "kelly_fraction": 0.025,
+      "reasoning": "Fourth-placed SC Freiburg (24 points, 7W-3D-2L, +11 GD) sit eight points above 12th-placed Mainz, arrive off a midweek European comeback win over Panathinaikos with a nearly full-strength XI, and are undefeated in their last 10 head-to-head meetings against Mainz. With Mainz struggling for home consistency at the MEWA Arena and missing Kacper Potulski and Silas (with Dominik Kohr doubtful), pricing Freiburg as 2.75 underdogs (36.4% implied) offers strong value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 11.53,
+  "acca_result": null,
+  "acca_return": null
+}

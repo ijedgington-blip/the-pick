@@ -15,9 +15,9 @@
       "kelly_fraction": 0.048,
       "reasoning": "Borussia Monchengladbach sit rock bottom of the Bundesliga in 18th with just 5 points from 12 games (1W, 2D, 9L, -16 GD), are still winless at Borussia-Park this season, and are missing several first-team players. Seventh-placed Eintracht Frankfurt (19 points) arrive unbeaten in four league matches with Jonathan Burkardt leading the attack and boast an 11-match unbeaten head-to-head run against Gladbach across all competitions, making 2.20 (45.5% implied) standout value even without captain Robin Koch.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.066,
       "reasoning": "Villarreal (7th) carry a five-match winning streak across all competitions—including three straight home victories at Estadio de la Cerámica, a 3-1 league win over Real Sociedad, and a 4-2 Champions League win midweek with Ayoze Pérez and Georges Mikautadze in sharp scoring form. Rayo Vallecano (13th) travel on a short turnaround after a bruising 5-0 midweek defeat to Athletic Club, struggle away from home, and are without suspended midfielder Unai López, making 1.70 (58.8% implied) clear value on the hosts.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 17,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.017,
       "reasoning": "Both West London sides are the Premier League's stalemate specialists this season—each has drawn 7 of their 14 league matches (50%). Fulham have drawn five of their last six league outings while staying unbeaten in five straight head-to-head meetings with Brentford (including a 0-0 draw in April 2026), and Brentford have drawn four of their six away league games, making 3.40 (29.4% implied) strong value on the draw.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 12.72,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "loss",
+  "acca_return": 0
 }
