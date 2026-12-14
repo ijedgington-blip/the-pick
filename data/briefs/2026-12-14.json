@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Espanyol vs Celta Vigo",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "pick": "Home",
+      "pick_label": "Espanyol to win",
+      "odds": 2.6,
+      "implied_prob": 38.5,
+      "our_prob": 47.0,
+      "edge": 8.5,
+      "kelly_fraction": 0.027,
+      "reasoning": "Espanyol (14th, 17 pts) enter on a five-match unbeaten league run (D-D-W-W-D) with three clean sheets and a full week's rest, while Celta Vigo (16th, 13 pts) have lost three consecutive La Liga games, are winless in seven away league trips, and arrive off a 4-1 defeat at Barcelona following midweek Europa League duty against Marseille. With Celta missing defender Sebastián Cáceres and Espanyol holding a 5W-3D-2L edge over the last 10 head-to-head meetings, Ladbrokes' 2.60 (38.5% implied) underprices the hosts even accounting for Omar El Hilali's suspension.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Hull City vs Tottenham Hotspur",
+      "league": "EPL",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "pick": "Home",
+      "pick_label": "Hull City to win",
+      "odds": 4.33,
+      "implied_prob": 23.1,
+      "our_prob": 29.0,
+      "edge": 5.9,
+      "kelly_fraction": 0.009,
+      "reasoning": "Hull City (11th, 21 pts) sit above Tottenham (12th, 20 pts) in the table and enter unbeaten in four league games (10 points from 12, including wins over Crystal Palace and Bournemouth) with Oli McBurnie (6 goals, 3 assists) in strong form. Spurs have been held to back-to-back 1-1 draws by Arsenal and Fulham and remain without Savio, Mykhailo Mudryk, Wilson Odobert, and Xavi Simons, making Ladbrokes' 1.80 away favouritism overcooked and leaving clear value on Hull at 4.33 (23.1% implied) at the MKM Stadium.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 11.26,
+  "acca_result": null,
+  "acca_return": null
+}
