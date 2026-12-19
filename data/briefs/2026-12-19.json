@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Burnley vs Stoke City",
+      "league": "Championship",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "pick": "Away",
+      "pick_label": "Stoke City to win",
+      "odds": 2.62,
+      "implied_prob": 38.2,
+      "our_prob": 49.0,
+      "edge": 10.8,
+      "kelly_fraction": 0.033,
+      "reasoning": "Stoke City sit 3rd in the Championship with 41 points from 21 games (13W-2D-6L), have won five of their last ten away trips, and arrive off a 1-0 win over 4th-placed West Brom. Burnley are 25 points behind in 23rd with just two league wins all season (2W-10D-9L), come off a 3-0 defeat to Sheffield United, and are hit by a lengthy injury list including Hannibal Mejbri, Kyle Walker, Hjalmar Ekdal, Jacob Bruun Larsen, and Mike Trésor. Ladbrokes pricing 23rd-placed Burnley as slight favourites over 3rd-placed Stoke leaves clear value on the visitors at 2.62.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "RB Leipzig vs Borussia Dortmund",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "pick": "Away",
+      "pick_label": "Borussia Dortmund to win",
+      "odds": 3.6,
+      "implied_prob": 27.8,
+      "our_prob": 37.0,
+      "edge": 9.2,
+      "kelly_fraction": 0.018,
+      "reasoning": "Bundesliga leaders Borussia Dortmund (1st, 30 points) sit eight points clear of 5th-placed RB Leipzig, enter on a three-match winning streak across competitions, and remain the only side unbeaten away from home in the league this season. Leipzig are winless in their last three Bundesliga matches and have defensive doubts over Castello Lukeba and Maxime Estève. While Dortmund are missing Gregor Kobel and suspended Felix Nmecha, Ladbrokes' 3.60 (27.8% implied) significantly underprices the league leaders.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Leeds United vs Fulham",
+      "league": "EPL",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "pick": "Home",
+      "pick_label": "Leeds United to win",
+      "odds": 1.85,
+      "implied_prob": 54.1,
+      "our_prob": 62.0,
+      "edge": 7.9,
+      "kelly_fraction": 0.046,
+      "reasoning": "Leeds United sit 7th in the Premier League with 24 points and one of the division's tightest defences (12 goals conceded in 15 games), arriving off a 0-0 draw at Liverpool and unbeaten in 11 matches at Elland Road while chasing a fourth straight home league win. Fulham sit 16th — just a point above the relegation zone — and are winless in seven league outings (D5, L2) after losing 2-0 at home to Brentford. At 1.85 (54.1% implied), Ladbrokes underestimates Leeds' strong home advantage and form gap.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 17.45,
+  "acca_result": null,
+  "acca_return": null
+}

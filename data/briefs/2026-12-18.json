@@ -15,9 +15,9 @@
       "kelly_fraction": 0.028,
       "reasoning": "West Bromwich Albion sit 4th in the Championship with 39 points from 21 games (+12 goal difference) and enter on a strong four-match unbeaten run (W-W-W-D) at a difficult Hawthorns ground. Sheffield United are seven points back in 8th and have struggled for consistency on the road, while West Brom hold a clear 10W-3D-5L home head-to-head advantage over the last 18 meetings here. Ladbrokes' 2.15 (46.5% implied) sits below wider market consensus and underprices the Baggies' home edge.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 21.5,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,13 +33,13 @@
       "kelly_fraction": 0.004,
       "reasoning": "Bayern Munich (1.35, below the 1.5 minimum) have dropped points in six of their 13 Bundesliga matches this season, slipped to 4th after a 3-1 loss to Hoffenheim and a 5-3 Champions League defeat to Slavia Prague, and are missing both Harry Kane and Jamal Musiala. While Werder Bremen's poor away form and lengthy absentee list (including suspended captain Marco Friedl) make an away win unlikely, Ladbrokes' 5.75 (17.4% implied) on the draw underestimates the chance of a depleted Bayern side being frustrated before the winter break.",
       "confidence": "low",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 12.36,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "loss",
+  "acca_return": 0
 }
