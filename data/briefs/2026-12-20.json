@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-20",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "SC Freiburg vs VfB Stuttgart",
+      "league": "Bundesliga - Germany",
+      "kickoff": "2026-12-20T14:30:00Z",
+      "pick": "Home",
+      "pick_label": "SC Freiburg to win",
+      "odds": 2,
+      "implied_prob": 50,
+      "our_prob": 60,
+      "edge": 10,
+      "kelly_fraction": 0.05,
+      "reasoning": "SC Freiburg sit 3rd/4th in the Bundesliga with 27 points from 13 matches (8W-3D-2L, +14 GD) and arrive on a 12-match unbeaten streak across all competitions, including a 4-1 away win at Mainz and a 3-0 Conference League victory midweek. VfB Stuttgart sit 10th (17 points, -2 GD) and are winless in their last four competitive away trips. With the home side winning each of the last five competitive meetings between these two clubs, Ladbrokes' even-money 2.00 (50.0% implied) underprices Freiburg's form and home advantage.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Celta Vigo vs Atlético Madrid",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-20T15:15:00Z",
+      "pick": "Away",
+      "pick_label": "Atlético Madrid to win",
+      "odds": 2.05,
+      "implied_prob": 48.8,
+      "our_prob": 57.5,
+      "edge": 8.7,
+      "kelly_fraction": 0.041,
+      "reasoning": "Atlético Madrid sit 3rd in La Liga with 35 points — 21 points ahead of 16th-placed Celta Vigo (14 points), who have not won a league match since October. Diego Simeone's side steadied their form with a 5-0 Copa del Rey win and need maximum points to stay in the title race. While Balaídos can be a stubborn venue, Ladbrokes pricing Atlético at 2.05 (48.8% implied) against a winless relegation-threatened side offers clear value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Alavés vs Elche CF",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-20T17:30:00Z",
+      "pick": "Home",
+      "pick_label": "Alavés to win",
+      "odds": 1.8,
+      "implied_prob": 55.6,
+      "our_prob": 63.5,
+      "edge": 7.9,
+      "kelly_fraction": 0.049,
+      "reasoning": "Alavés sit 10th with 21 points and enter on an eight-match unbeaten run across all competitions (5W-3D), including a 2-1 victory over Real Madrid and a 3-0 Copa del Rey win over Girona. Elche sit 19th in the relegation zone with 12 points (2W-6D-8L) and are winless in their last seven matches across league and cup. Even with Alavés managing a couple of fitness concerns, 1.80 (55.6% implied) at Mendizorroza underestimates the gap in current form.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 7.38,
+  "acca_result": null,
+  "acca_return": null
+}
