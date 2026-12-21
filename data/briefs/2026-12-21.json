@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-21",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Athletic Bilbao vs Real Betis",
+      "league": "La Liga - Spain",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 3.75,
+      "implied_prob": 26.7,
+      "our_prob": 33.5,
+      "edge": 6.8,
+      "kelly_fraction": 0.012,
+      "reasoning": "Ladbrokes price Athletic Bilbao at 1.91 (52.4% implied) largely on San Mamés reputation, despite Athletic sitting 7th (24 points, 6W-6D-4L) and going winless in their last two home league outings. Fourth-placed Real Betis (31 points) arrive unbeaten in their last six away league trips (3W-3D), yet have failed to win any of their last nine visits to Basque opposition (5D-4L). With Athletic drawing 37.5% of their league games, both sides drawing 1-1 in their last La Liga fixtures, and two of the last four head-to-heads ending level, the draw at 3.75 (26.7% implied) is underpriced.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Chelsea vs Aston Villa",
+      "league": "EPL",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 3.7,
+      "implied_prob": 27,
+      "our_prob": 32,
+      "edge": 5,
+      "kelly_fraction": 0.009,
+      "reasoning": "Chelsea (8th, 23 points) and Aston Villa (9th, 22 points) are virtually inseparable in the table, making Ladbrokes' 2.00 (50.0% implied) on Chelsea overly short against a Villa side riding an 11-match unbeaten league streak (5W-6D). While Villa's poor historical record in Monday away fixtures (1 win in 14) and Chelsea's strong home form (6 wins in 9) temper the case for an away win, Villa's high draw rate during their unbeaten run (6 of 11) and two evenly matched squads make the draw at 3.70 (27.0% implied) the standout value angle.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 13.88,
+  "acca_result": null,
+  "acca_return": null
+}
