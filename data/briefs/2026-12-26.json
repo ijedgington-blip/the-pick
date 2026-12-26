@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Bolton Wanderers vs Burnley",
+      "league": "Championship",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 3.7,
+      "implied_prob": 27,
+      "our_prob": 34.5,
+      "edge": 7.5,
+      "kelly_fraction": 0.014,
+      "reasoning": "Burnley have drawn 11 of their 22 Championship matches (50%), including three of their last four (W-D-D-L-D), and have underperformed their xPts by 5.6 points. Bolton sit 4.0 points ahead of their xPts with a -8.4 xG difference (29.3 xGF / 37.7 xGA) and lose key creator Gaizka Larrazabal (suspension) with top scorer Sam Dalby doubtful. With Bolton's attack blunted and Burnley's extreme draw rate in a North-West derby, Ladbrokes' 3.70 (27.0% implied) materially underprices the stalemate.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Newcastle United vs Manchester City",
+      "league": "EPL",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "pick": "Away",
+      "pick_label": "Manchester City to win",
+      "odds": 2,
+      "implied_prob": 50,
+      "our_prob": 56.5,
+      "edge": 6.5,
+      "kelly_fraction": 0.033,
+      "reasoning": "Ladbrokes hang 2.00 (50.0% implied) on Manchester City — well above Pinnacle's 1.892 (52.9%) even after sharp drift — overreacting to Newcastle's 4-1 win over 10-man Brentford and City's four-game winless away run. Underlying numbers strongly favour City (31.8 xGF / 20.2 xGA, 29.5 xPts, Haaland on 15 goals and scoring in six straight) against a Newcastle side overperforming xPts by +5.8 (19.2 xPts vs 25 actual) with three defeats in their last five home league games. With Yoane Wissa suspended, Tino Livramento out, and captain Dan Burn a major doubt while City are nearly full-strength (only Kovacic out), evens on City is clear value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Preston North End vs Derby County",
+      "league": "Championship",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "pick": "Home",
+      "pick_label": "Preston North End to win",
+      "odds": 2.62,
+      "implied_prob": 38.2,
+      "our_prob": 44,
+      "edge": 5.8,
+      "kelly_fraction": 0.018,
+      "reasoning": "A standout sharp-vs-retail discrepancy: Pinnacle has steamed Preston into 2.43 (41.2% implied, Betfair 2.45), yet Ladbrokes still prices them as 2.62 (38.2% implied) home underdogs behind Derby (2.60). Despite sitting bottom on 15 points, Preston's underlying process produces 24.6 xPts (-9.6 points of underperformance, finishing 5.7 goals below xG) — stronger than Derby's 21.7 xPts. With Derby's key defender Matt Clarke doubtful alongside six expected absentees, Preston at 2.62 offers strong positive regression value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 19.39,
+  "acca_result": null,
+  "acca_return": null
+}
