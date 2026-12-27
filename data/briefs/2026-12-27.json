@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-27",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Manchester United vs Nottingham Forest",
+      "league": "EPL",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "pick": "Away",
+      "pick_label": "Nottingham Forest to win",
+      "odds": 3.2,
+      "implied_prob": 31.3,
+      "our_prob": 35.0,
+      "edge": 3.7,
+      "kelly_fraction": 0.008,
+      "reasoning": "The market already prices bottom-placed Manchester United as odds-on/short favourites on xG regression alone, yet Nottingham Forest actually boast the stronger underlying process (25.19 xPts vs United's 21.61 xPts, seventh-best xGD in the league, and a 2.03/1.63 away xG split). Forest arrive unbeaten in five with key centre-back Murillo returning from suspension and Liam Delap in form (four goals in six), while United have failed to keep a clean sheet in 16 league games and face major defensive doubts with Leny Yoro out and Lisandro Martínez, Matthijs de Ligt, and Bryan Mbeumo all doubtful. Ladbrokes' 3.20 is tighter than sharp prices (Pinnacle 3.46), keeping confidence low, but Forest still offer modest positive value.",
+      "confidence": "low",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Coventry City vs Chelsea",
+      "league": "EPL",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 4.0,
+      "implied_prob": 25.0,
+      "our_prob": 28.5,
+      "edge": 3.5,
+      "kelly_fraction": 0.006,
+      "reasoning": "Ladbrokes' 1.60 (62.5% implied) on Chelsea away materially overprices a side with just two away league wins (W2-D1-L4), a poor 1.18/1.90 away xG split, and clear finishing regression risk (30 goals scored from 23.7 xG). Chelsea also lose regular starter Levi Colwill to suspension alongside injured defenders Reece James and Jorrel Hato, while Coventry hold a two-day rest advantage. With Coventry missing Haji Wright and Taiwo Awoniyi (and Jack Rudoni doubtful) while Chelsea regain Cole Palmer and João Pedro, the Draw at 4.00 is a cleaner way to fade Chelsea than backing Coventry outright.",
+      "confidence": "low",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Crystal Palace vs Arsenal",
+      "league": "EPL",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 4.8,
+      "implied_prob": 20.8,
+      "our_prob": 24.0,
+      "edge": 3.2,
+      "kelly_fraction": 0.004,
+      "reasoning": "Arsenal (1.40, ineligible under the 1.50 minimum odds rule) have steamed on Jean-Philippe Mateta's absence, but the market overstates their away dominance: the leaders have drawn three consecutive away league games, scored just nine goals in eight away fixtures (1.50/1.25 away xG), gone six league matches without a clean sheet, and remain without Bukayo Saka while outperforming their season xPts by +7.4. Palace are unbeaten in five across all competitions under Thomas Frank and have scored 11 in their last five league games; without Mateta an outright home win is a stretch, making the Draw at 4.80 the best value angle on the match.",
+      "confidence": "low",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 61.44,
+  "acca_result": null,
+  "acca_return": null
+}
