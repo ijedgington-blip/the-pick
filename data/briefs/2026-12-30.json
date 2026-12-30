@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-30",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Aston Villa vs Liverpool",
+      "league": "Premier League",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "pick": "Home",
+      "pick_label": "Aston Villa to win",
+      "odds": 2.45,
+      "implied_prob": 40.8,
+      "our_prob": 48.0,
+      "edge": 7.2,
+      "kelly_fraction": 0.025,
+      "reasoning": "Aston Villa are 13 unbeaten in the Premier League and have won three straight without conceding (6-0 at Coventry, 2-0 at Chelsea, 2-0 vs Leeds; 358 minutes without letting in a goal), with Nicolas Jackson (10 league goals) and Johan Manzambi (8 assists) in peak form. Liverpool drew 1-1 at Hull with Alexander Isak scoreless in seven, Milos Kerkez suspended, Virgil van Dijk doubtful, and Joe Gomez carrying a knock. With equal rest and Liverpool drifting in the market, Ladbrokes' near coin-flip 2.45 underprices Villa at home.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Ipswich Town vs Chelsea",
+      "league": "Premier League",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 3.9,
+      "implied_prob": 25.6,
+      "our_prob": 31.0,
+      "edge": 5.4,
+      "kelly_fraction": 0.009,
+      "reasoning": "Chelsea have been backed in sharply after beating Coventry 3-1, but hat-trick scorer Joao Pedro (8 goals, 3 assists in 8 league games) came off after 65 minutes with a knee concern and is a major doubt ahead of Newcastle on 3 January. Ipswich have an extra day's rest and just kept their first Premier League clean sheet in a compact, duel-heavy 0-0 against Brentford — exactly the physical away test that has disrupted Chelsea at Brentford, Sunderland, and Forest. At 3.90, the draw is underpriced.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Newcastle United vs Nottingham Forest",
+      "league": "Premier League",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "pick": "Away",
+      "pick_label": "Nottingham Forest to win",
+      "odds": 3.5,
+      "implied_prob": 28.6,
+      "our_prob": 33.5,
+      "edge": 4.9,
+      "kelly_fraction": 0.01,
+      "reasoning": "Newcastle's home/away split is stark: they have only two wins from nine at St James' Park (1.0 point per home game, 16th-best in the division) and nine home league defeats in calendar 2026, struggling to break down compact opponents when forced onto the front foot. Forest were unbeaten in five before losing 0-2 at Manchester United and their sit-and-counter profile targets Newcastle's exact home vulnerability. Ladbrokes' 2.05 favouritism on Newcastle rests on overall table position rather than home output, leaving value on Forest at 3.50.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 33.44,
+  "acca_result": null,
+  "acca_return": null
+}

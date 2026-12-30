@@ -15,9 +15,9 @@
       "kelly_fraction": 0.019,
       "reasoning": "Burnley are still winless at home all season (0W-8D-3L) with 11 draws in 23 overall and at least seven players out including Kyle Walker and Reo Hatate. Lincoln are unbeaten in four under Alan Sheehan with three draws and only three goals conceded, yet remain winless in seven away. Ladbrokes price Burnley as 2.20 favourites despite their home win drought, leaving strong structural value on the draw.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.014,
       "reasoning": "Swansea have drawn three straight and conceded just 8 goals in 11 home league games, but central midfield is depleted with Stamenic, Fulton, and Franco all sidelined. QPR boast a superior underlying xGD (+5.2 vs Swansea's +0.4) yet have won just once in nine away and scored no more than a single goal in any of those nine trips. At 3.70, Ladbrokes underprice the draw in a tight, low-scoring matchup.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "win",
+      "return": 37,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.043,
       "reasoning": "Wrexham have lost just once in 10 (21 points), winning their last three at home and dropping only two points in their last six at the Racecourse. Blackburn arrive with 1 point from their last five, conceding 3+ in four of their last six away (all defeats) with a poor 0.98 xGF / 2.12 xGA away split, and captain Todd Cantwell is suspended. Ladbrokes' 1.80 beats Pinnacle's 1.78 and offers clean value on the hosts.",
       "confidence": "high",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 21.98,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "loss",
+  "acca_return": 0
 }
