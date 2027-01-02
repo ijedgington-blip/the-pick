@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-02",
+  "picks": [
+    {
+      "rank": 1,
+      "match": "Bournemouth vs Aston Villa",
+      "league": "Premier League",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "pick": "Away",
+      "pick_label": "Aston Villa to win",
+      "odds": 3.2,
+      "implied_prob": 31.3,
+      "our_prob": 38.5,
+      "edge": 7.2,
+      "kelly_fraction": 0.016,
+      "reasoning": "Ladbrokes price Bournemouth as 2.10 favourites despite the Cherries being winless in their last four home games, missing suspended Ryan Christie, and failing to beat Villa in their last seven league meetings. Aston Villa sit higher in the table (8th vs 10th), are unbeaten in seven away matches (4W-3D-1L, 18 goals scored in 8 trips), and took 13 points from their last six before Tyrone Mings's red card swung the Liverpool match. Mings's suspension and Alysson's xG overperformance add variance, but 3.20 underprices Villa's away strength.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 2,
+      "match": "Brighton and Hove Albion vs Manchester United",
+      "league": "Premier League",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "pick": "Home",
+      "pick_label": "Brighton and Hove Albion to win",
+      "odds": 1.8,
+      "implied_prob": 55.6,
+      "our_prob": 62.5,
+      "edge": 6.9,
+      "kelly_fraction": 0.043,
+      "reasoning": "Brighton sit 3rd with the Premier League's best goal difference (+25), a 6W-1D-1L home record (2.22 xG for vs 0.87 xGA at home), and a six-match unbeaten run. Manchester United are 15th, winless on the road all season (0W-3D-6L, losing their last five away while conceding 2+ in each), and travel without six absentees including suspended Andrey Santos, Mason Mount, Benjamin Šeško, Leny Yoro, Carlos Baleba, and Manuel Ugarte. Brighton's drift from 1.66 to 1.80 on Dunk/Mitoma news and United's home wins creates clear value on the hosts.",
+      "confidence": "high",
+      "result": null,
+      "return": null,
+      "settled": false
+    },
+    {
+      "rank": 3,
+      "match": "Nottingham Forest vs Fulham",
+      "league": "Premier League",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "pick": "Draw",
+      "pick_label": "Draw",
+      "odds": 3.4,
+      "implied_prob": 29.4,
+      "our_prob": 35.5,
+      "edge": 6.1,
+      "kelly_fraction": 0.013,
+      "reasoning": "Forest look short at 1.91 given their draw-heavy profile (four draws in their last six) and tight, low-scoring home matches—averaging just 1.0 goal scored and 0.88 conceded per home game. Fulham are winless in 10 and missing key starters Josh King, Oscar Bobb, and Ryan Sessegnon, but they have drawn five of their nine away league matches (1W-5D-3L). With both sides' splits pointing strongly toward a stalemate, the Draw at 3.40 (29.4% implied) offers solid value.",
+      "confidence": "medium",
+      "result": null,
+      "return": null,
+      "settled": false
+    }
+  ],
+  "acca_available": true,
+  "acca_odds": 19.58,
+  "acca_result": null,
+  "acca_return": null
+}

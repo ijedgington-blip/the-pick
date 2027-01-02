@@ -15,9 +15,9 @@
       "kelly_fraction": 0.013,
       "reasoning": "Ladbrokes price Swansea at 1.55 (64.5% implied) despite the hosts being winless in five with four consecutive draws—including a 1-1 reverse at Charlton—and carrying a heavy injury list (Stamenic, Fulton, Franco, Idah, Yeo, Parente and Burgess out). Charlton have taken more points across the last six games (8 vs 7), making the Draw at 4.33 (23.1% implied) the clearest mispricing on the card.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 2,
@@ -33,9 +33,9 @@
       "kelly_fraction": 0.017,
       "reasoning": "Major form-versus-price mismatch: Southampton have managed just 4 points from their last six matches, conceding 3+ goals three times including a 0-3 home defeat to West Ham on 29 December. Cardiff have taken 13 points from their last six, thrashed Southampton 4-1 in the reverse fixture three weeks ago, and have 20-goal top scorer Jack Moylan fresh off a hat-trick. Cardiff's centre-back absences add variance, but 3.25 underprices their momentum.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     },
     {
       "rank": 3,
@@ -51,13 +51,13 @@
       "kelly_fraction": 0.015,
       "reasoning": "Second-placed Stoke (45 pts, 10 from their last six and fresh off a 3-0 away win at Bristol City) are 3.25 underdogs against 4th-placed West Brom (43 pts) just 72 hours after WBA suffered a shock 0-6 home humiliation by bottom club Preston. Stoke already beat West Brom 1-0 in the reverse fixture on 12 December, and 30.8% implied still undervalues the higher-placed, in-form side in a promotion six-pointer.",
       "confidence": "medium",
-      "result": null,
-      "return": null,
-      "settled": false
+      "result": "loss",
+      "return": 0,
+      "settled": true
     }
   ],
   "acca_available": true,
   "acca_odds": 45.74,
-  "acca_result": null,
-  "acca_return": null
+  "acca_result": "loss",
+  "acca_return": 0
 }
